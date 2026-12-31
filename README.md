@@ -1,8 +1,8 @@
 # These are the pre-built library files of raylib library for windows-desktop, the raylib library was created by @raysan5.
 
 simply place the `include` and `lib` folders in the directory of your compiler Ex. `C:\msys64\ucrt64`. it contains a `.dll` if linked dynamically. just put the `.dll` file in the same directory as the `.exe` of your program. 
-then simply add static arguments in your g++ command.
 
+simply add static arguments in your g++ command.
 
 Example
 `
